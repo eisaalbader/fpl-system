@@ -1,0 +1,52 @@
+as_of_utc,player_id,field,old,new
+2026-12-04T18:59:14.025703+00:00,19,news,Hamstring injury - Unknown return date,Hamstring injury - Expected back 13 Dec
+2026-12-04T18:59:14.025703+00:00,596,news,Hamstring injury - Expected back 2 Jan,Hamstring injury - Expected back 13 Dec
+2026-12-04T18:59:14.025703+00:00,121,news,Hamstring injury - Expected back 5 Dec,Hamstring injury - Unknown return date
+2026-12-04T18:59:14.025703+00:00,130,status,d,a
+2026-12-04T18:59:14.025703+00:00,130,news,Ankle injury - 75% chance of playing,
+2026-12-04T18:59:14.025703+00:00,130,chance_of_playing_next_round,75,100
+2026-12-04T18:59:14.025703+00:00,158,status,i,a
+2026-12-04T18:59:14.025703+00:00,158,news,Ankle injury - Unknown return date,
+2026-12-04T18:59:14.025703+00:00,158,chance_of_playing_next_round,0,100
+2026-12-04T18:59:14.025703+00:00,289,status,a,d
+2026-12-04T18:59:14.025703+00:00,289,news,,Head injury - 75% chance of playing
+2026-12-04T18:59:14.025703+00:00,289,news_added,2026-10-31T18:00:09.584315Z,2026-12-04T18:30:05.945586Z
+2026-12-04T18:59:14.025703+00:00,289,chance_of_playing_next_round,100,75
+2026-12-04T18:59:14.025703+00:00,289,ep_next,1.2,0.9
+2026-12-04T18:59:14.025703+00:00,586,status,a,d
+2026-12-04T18:59:14.025703+00:00,586,news,,Head injury - 75% chance of playing
+2026-12-04T18:59:14.025703+00:00,586,news_added,2026-11-16T19:00:05.574151Z,2026-12-04T18:30:06.286524Z
+2026-12-04T18:59:14.025703+00:00,586,chance_of_playing_next_round,100,75
+2026-12-04T18:59:14.025703+00:00,586,ep_next,3.5,2.6
+2026-12-04T18:59:14.025703+00:00,308,status,a,d
+2026-12-04T18:59:14.025703+00:00,308,news,,Knee injury - 50% chance of playing
+2026-12-04T18:59:14.025703+00:00,308,news_added,,2026-12-04T14:30:06.267186Z
+2026-12-04T18:59:14.025703+00:00,308,chance_of_playing_next_round,,50
+2026-12-04T18:59:14.025703+00:00,308,ep_next,0.2,0.1
+2026-12-04T18:59:14.025703+00:00,619,status,a,i
+2026-12-04T18:59:14.025703+00:00,619,news,,Hamstring injury - Unknown return date
+2026-12-04T18:59:14.025703+00:00,619,news_added,,2026-12-04T14:30:06.538624Z
+2026-12-04T18:59:14.025703+00:00,619,chance_of_playing_next_round,,0
+2026-12-04T18:59:14.025703+00:00,619,ep_next,2.8,0.0
+2026-12-04T18:59:14.025703+00:00,481,status,d,a
+2026-12-04T18:59:14.025703+00:00,481,news,Hip injury - 75% chance of playing,
+2026-12-04T18:59:14.025703+00:00,481,chance_of_playing_next_round,75,100
+2026-12-04T18:59:14.025703+00:00,481,ep_next,3.2,4.2
+2026-12-04T18:59:14.025703+00:00,422,news,Illness - 50% chance of playing,Illness - 75% chance of playing
+2026-12-04T18:59:14.025703+00:00,422,chance_of_playing_next_round,50,75
+2026-12-04T18:59:14.025703+00:00,422,ep_next,0.4,0.6
+2026-12-04T18:59:14.025703+00:00,458,status,i,d
+2026-12-04T18:59:14.025703+00:00,458,news,Unspecified injury - Unknown return date,Unspecified injury - 50% chance of playing
+2026-12-04T18:59:14.025703+00:00,458,chance_of_playing_next_round,0,50
+2026-12-04T18:59:14.025703+00:00,634,status,i,d
+2026-12-04T18:59:14.025703+00:00,634,news,Foot injury - Unknown return date,Foot injury - 75% chance of playing
+2026-12-04T18:59:14.025703+00:00,634,chance_of_playing_next_round,0,75
+2026-12-04T18:59:14.025703+00:00,634,ep_next,0.0,0.2
+2026-12-04T18:59:14.025703+00:00,471,status,d,a
+2026-12-04T18:59:14.025703+00:00,471,news,Illness - 75% chance of playing,
+2026-12-04T18:59:14.025703+00:00,471,chance_of_playing_next_round,75,100
+2026-12-04T18:59:14.025703+00:00,471,ep_next,0.8,1.0
+2026-12-04T18:59:14.025703+00:00,486,status,d,i
+2026-12-04T18:59:14.025703+00:00,486,news,Hamstring injury - 75% chance of playing,Hamstring injury - Expected back 2 Jan
+2026-12-04T18:59:14.025703+00:00,486,chance_of_playing_next_round,75,0
+2026-12-04T18:59:14.025703+00:00,486,ep_next,1.7,0.0
