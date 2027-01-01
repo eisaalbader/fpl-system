@@ -1,8 +1,8 @@
-# GW19 Decision Report
+# GW20 Decision Report
 
-Generated **2027-01-01 17:06 UTC** · Deadline **2027-01-01T18:30:00Z**
+Generated **2027-01-01 21:52 UTC** · Deadline **2027-01-05T18:00:00Z**
 
-🟢 Data is 0.4h old.
+🟢 Data is 1.2h old.
 
 ## 0. Transfer plan — what to do this week
 
@@ -10,20 +10,20 @@ Generated **2027-01-01 17:06 UTC** · Deadline **2027-01-01T18:30:00Z**
 
 ### → TRANSFER
 
-Gains +1.24 xP over holding, using a free transfer. No hit taken.
+Gains +1.20 xP over holding, using a free transfer. No hit taken.
 
 | OUT | Sell for | IN | Cost | xP |
 |---|--:|---|--:|--:|
-| Tarkowski (EVE) | 6.1 | Mukiele (SUN) | 5.3 | 4.95 |
+| Guéhi (MCI) | 5.8 | Murillo (NFO) | 5.5 | 5.15 |
 
 **All options considered:**
 
 | Transfers | Hit | Gross xP | Net xP |
 |--:|--:|--:|--:|
-| 0 | -0 | 57.36 | **57.36** |
-| 1 ← | -0 | 58.60 | **58.60** |
-| 2 | -0 | 59.42 | **59.42** |
-| 3 | -0 | 59.99 | **59.99** |
+| 0 | -0 | 56.66 | **56.66** |
+| 1 ← | -0 | 57.86 | **57.86** |
+| 2 | -0 | 59.05 | **59.05** |
+| 3 | -0 | 59.97 | **59.97** |
 
 *Net xP is for THIS gameweek only. A transfer that looks marginal here may be clearly right over five weeks — multi-gameweek planning is not yet built, which is why the thresholds are conservative.*
 
@@ -35,30 +35,30 @@ Gains +1.24 xP over holding, using a free transfer. No hit taken.
 
 Your own squad, best legal XI. These are players you already have.
 
-Formation **4-3-3** · Squad cost **£101.5m** · XI expected points (captain doubled) **57.36**
+Formation **4-3-3** · Squad cost **£101.5m** · XI expected points (captain doubled) **56.66**
 
 | Player | Team | £ | xP | P(60+) | Mins | DefCon | Own% | Conf | Note |
 |---|---|--:|--:|--:|--:|--:|--:|---|---|
-| Trafford | LEE | 5.3 | 5.04 | 0.98 | 86 | - | 12.6 | medium |  |
-| De Cuyper | BHA | 5.9 | 5.08 | 0.96 | 81 | 0.01 | 56.7 | medium |  |
-| Guéhi | MCI | 5.8 | 4.40 | 0.94 | 80 | 0.15 | 10.9 | medium |  |
-| Muharemović | LEE | 5.6 | 4.32 | 0.99 | 87 | - | 18.0 | very low | no prior |
-| Tarkowski | EVE | 6.1 | 3.71 | 0.84 | 73 | 0.42 | 10.3 | medium |  |
-| B.Fernandes | MUN | 11.8 | 5.48 | 0.94 | 84 | 0.10 | 21.8 | medium |  |
-| Tavernier | BOU | 6.6 | 4.55 | 0.88 | 76 | 0.11 | 21.1 | medium |  |
-| Mbeumo | MUN | 7.5 | 4.48 | 0.88 | 76 | 0.01 | 10.0 | medium |  |
-| Haaland | MCI | 15.9 | 5.76 | 0.99 | 87 | - | 78.5 | medium |  |
-| Calvert-Lewin | LEE | 6.6 | 4.68 | 0.96 | 82 | - | 33.1 | medium |  |
-| Barry | EVE | 5.6 | 4.10 | 0.88 | 75 | - | 8.3 | medium |  |
+| Trafford | LEE | 5.3 | 4.48 | 0.98 | 86 | - | 12.3 | medium |  |
+| De Cuyper | BHA | 5.9 | 5.06 | 0.96 | 81 | 0.01 | 57.4 | medium |  |
+| Tarkowski | EVE | 6.1 | 3.99 | 0.89 | 78 | 0.43 | 10.3 | medium |  |
+| Guéhi | MCI | 5.8 | 3.95 | 0.94 | 80 | 0.15 | 10.9 | medium |  |
+| Muharemović | LEE | 5.6 | 3.78 | 0.99 | 87 | - | 18.1 | very low | no prior |
+| B.Fernandes | MUN | 11.8 | 5.65 | 0.94 | 84 | 0.10 | 21.8 | medium |  |
+| Mbeumo | MUN | 7.5 | 4.64 | 0.88 | 76 | 0.01 | 10.0 | medium |  |
+| Tavernier | BOU | 6.6 | 4.45 | 0.88 | 76 | 0.11 | 21.7 | medium |  |
+| Haaland | MCI | 15.9 | 5.76 | 0.99 | 87 | - | 78.9 | medium |  |
+| Calvert-Lewin | LEE | 6.6 | 4.93 | 0.96 | 85 | - | 33.4 | medium |  |
+| Barry | EVE | 5.6 | 4.21 | 0.88 | 77 | - | 8.4 | medium |  |
 
 ## 2. Bench (in auto-sub order)
 
 | Order | Player | Team | £ | xP | Why here |
 |---|---|---|--:|--:|---|
-| GK | Scherpen | IPS | 4.3 | 0.84 | Backup keeper — only plays if your starter is dropped |
-| 1 | Janelt | BRE | 5.0 | 3.64 | Ordered by expected points |
-| 2 | E.Le Fée | SUN | 5.6 | 3.32 | Ordered by expected points |
-| 3 | Thomas | COV | 3.9 | 2.52 | Ordered by expected points |
+| GK | Scherpen | IPS | 4.3 | 1.00 | Backup keeper — only plays if your starter is dropped |
+| 1 | Janelt | BRE | 5.0 | 3.50 | Ordered by expected points |
+| 2 | E.Le Fée | SUN | 5.6 | 3.20 | Ordered by expected points |
+| 3 | Thomas | COV | 3.9 | 3.04 | Ordered by expected points |
 
 ## 3. Captain
 
@@ -66,8 +66,8 @@ Formation **4-3-3** · Squad cost **£101.5m** · XI expected points (captain do
 
 | | xP | Floor (p10) | Ceiling (p90) | Exp mins | Own% |
 |---|--:|--:|--:|--:|--:|
-| Haaland | 5.76 | 0.0 | 13.5 | 87 | 78.5 |
-| B.Fernandes (vice) | 5.48 | 0.0 | 12.6 | 84 | 21.8 |
+| Haaland | 5.76 | 0.0 | 13.5 | 87 | 78.9 |
+| B.Fernandes (vice) | 5.65 | 0.0 | 13.0 | 84 | 21.8 |
 
 
 **Where the captain's points come from:**
@@ -83,25 +83,25 @@ Formation **4-3-3** · Squad cost **£101.5m** · XI expected points (captain do
 | Player | Team | Status | Chance | News |
 |---|---|---|--:|---|
 | Hill | BOU | d | 75% | Head injury - 75% chance of playing |
-| Kerkez | LIV | d | 75% | Illness - 75% chance of playing |
+| Branthwaite | EVE | d | 75% | Leg injury - 75% chance of playing |
 | Muñoz | NFO | d | 75% | Knee injury - 75% chance of playing |
+| Kerkez | LIV | d | 75% | Illness - 75% chance of playing |
 | Tonali | TOT | d | 75% | Illness - 75% chance of playing |
 | Milenković | NFO | d | 75% | Ankle injury - 75% chance of playing |
 | Kudus | TOT | d | 75% | Knee injury - 75% chance of playing |
 | Barcola | LIV | d | 75% | Leg injury - 75% chance of playing |
 | Gakpo | LIV | d | 75% | Unspecified injury - 75% chance of playing |
-| Diomande | NFO | d | 75% | Illness - 75% chance of playing |
-| Munoz | LIV | d | 75% | Illness - 75% chance of playing |
-| Lindelöf | AVL | d | 50% | Hamstring injury - 50% chance of playing |
 | Martinez | MUN | d | 75% | Unspecified injury - 75% chance of playing |
+| Diomande | NFO | d | 75% | Illness - 75% chance of playing |
+| Lindelöf | AVL | d | 50% | Hamstring injury - 50% chance of playing |
+| Munoz | LIV | d | 75% | Illness - 75% chance of playing |
 | Cunha | MUN | d | 50% | Unspecified injury - 50% chance of playing |
 | Lukić | IPS | d | 50% | Hamstring injury - 50% chance of playing |
-| Virgil | LIV | d | 25% | Knee injury - 25% chance of playing |
 
 ## 5. Biggest risks in this recommendation
 
 1. **Minutes at the top end.** The model is measured 25.7% better than a price heuristic, but GW1 top-end calibration swings a lot season to season (+0.047, +0.065, +0.037, -0.103 across four held-out GW1s). For players shown above P(60+) = 0.6, treat the number as roughly +/- 0.07. Managers experiment in GW1.
-2. **Players with no usable history** — new signings, promoted-club players, youth. These are effectively unknown: Tzolakis (HUL), Muharemović (LEE), Silva (BOU), Jacquet (LIV), Horníček (NEW), Elvedi (LEE), Suzuki (AVL), Ajayi (HUL)
+2. **Players with no usable history** — new signings, promoted-club players, youth. These are effectively unknown: Tzolakis (HUL), Suzuki (AVL), Davis (IPS), Horníček (NEW), Muharemović (LEE), Jacquet (LIV), Silva (BOU), Elvedi (LEE)
 3. **DefCon rests on ONE season.** Defensive contributions only exist from 2025/26, so there is no cross-season validation. Rates are shrunk hard, but treat DefCon columns as the least reliable numbers in this report.
 4. **Clean sheets use FPL's own strength ratings**, which at GW1 are themselves last season's guesses. Bookmaker odds would be sharper.
 5. **Correlation is ignored.** Owning three defenders from one club is riskier than the individual numbers suggest — they all live or die on the same clean sheet. The joint simulation will fix this.
@@ -143,66 +143,66 @@ Check these before locking in:
 
 | Player | Team | £ | xP | P(60+) | Mins | DefCon | Own% | Conf | Note |
 |---|---|--:|--:|--:|--:|--:|--:|---|---|
-| Trafford | LEE | 5.3 | 5.04 | 0.98 | 86 | - | 12.6 | medium |  |
-| Raya | ARS | 6.2 | 4.87 | 0.99 | 87 | - | 43.1 | medium |  |
-| A.Becker | LIV | 5.5 | 4.80 | 0.97 | 86 | - | 5.2 | medium |  |
-| Kelleher | BRE | 5.0 | 4.61 | 0.93 | 81 | - | 5.9 | medium |  |
-| Roefs | SUN | 4.8 | 4.56 | 0.98 | 86 | - | 2.2 | medium |  |
-| Sels | NFO | 4.9 | 4.40 | 0.97 | 86 | - | 1.2 | medium |  |
-| Tzolakis | HUL | 4.8 | 4.35 | 0.98 | 86 | - | 15.2 | very low | no prior |
-| Donnarumma | MCI | 5.3 | 4.34 | 0.94 | 84 | - | 5.6 | medium |  |
-| Verbruggen | BHA | 5.0 | 4.33 | 0.99 | 87 | - | 28.6 | medium |  |
-| Petrović | BOU | 4.5 | 4.07 | 0.98 | 86 | - | 3.8 | medium |  |
-| Kinsky | TOT | 4.5 | 4.04 | 0.96 | 85 | - | 15.7 | medium |  |
-| Pickford | EVE | 5.4 | 3.97 | 0.99 | 87 | - | 7.1 | medium |  |
+| Sels | NFO | 4.9 | 4.66 | 0.97 | 86 | - | 1.2 | medium |  |
+| Kinsky | TOT | 4.5 | 4.53 | 0.96 | 85 | - | 16.3 | medium |  |
+| Trafford | LEE | 5.3 | 4.48 | 0.98 | 86 | - | 12.3 | medium |  |
+| A.Becker | LIV | 5.5 | 4.41 | 0.97 | 86 | - | 5.0 | medium |  |
+| Raya | ARS | 6.2 | 4.36 | 0.99 | 87 | - | 42.6 | medium |  |
+| Verbruggen | BHA | 5.0 | 4.31 | 0.99 | 87 | - | 29.6 | medium |  |
+| Lammens | MUN | 4.7 | 4.25 | 0.97 | 86 | - | 5.8 | medium |  |
+| Leno | FUL | 4.5 | 4.15 | 0.98 | 86 | - | 3.5 | medium |  |
+| Rushworth | COV | 4.4 | 4.12 | 0.97 | 86 | - | 0.8 | medium |  |
+| Tzolakis | HUL | 4.8 | 4.09 | 0.98 | 86 | - | 15.5 | very low | no prior |
+| Pickford | EVE | 5.4 | 4.07 | 0.99 | 87 | - | 7.1 | medium |  |
+| Suzuki | AVL | 5.1 | 4.06 | 0.93 | 83 | - | 3.7 | very low | no prior |
 
 ### DEF
 
 | Player | Team | £ | xP | P(60+) | Mins | DefCon | Own% | Conf | Note |
 |---|---|--:|--:|--:|--:|--:|--:|---|---|
-| Gabriel | ARS | 8.4 | 5.66 | 0.99 | 87 | 0.33 | 31.8 | medium |  |
-| De Cuyper | BHA | 5.9 | 5.08 | 0.96 | 81 | 0.01 | 56.7 | medium |  |
-| Mukiele | SUN | 5.3 | 4.95 | 0.88 | 77 | 0.48 | 1.8 | medium |  |
-| Bogle | LEE | 5.0 | 4.91 | 0.93 | 79 | 0.05 | 13.4 | medium |  |
-| Murillo | NFO | 5.5 | 4.91 | 0.92 | 83 | 0.42 | 1.7 | medium |  |
-| Justin | LEE | 4.6 | 4.90 | 0.95 | 80 | 0.19 | 4.1 | medium |  |
-| Ajer | BRE | 4.8 | 4.58 | 0.90 | 81 | 0.34 | 8.6 | medium |  |
-| Van Hecke | TOT | 5.1 | 4.50 | 0.93 | 82 | 0.33 | 18.1 | medium |  |
-| Guéhi | MCI | 5.8 | 4.40 | 0.94 | 80 | 0.15 | 10.9 | medium |  |
-| Branthwaite | EVE | 5.5 | 4.34 | 0.91 | 82 | 0.48 | 2.2 | medium |  |
-| Muharemović | LEE | 5.6 | 4.32 | 0.99 | 87 | - | 18.0 | very low | no prior |
-| Hall | NEW | 5.3 | 4.25 | 0.96 | 86 | 0.33 | 17.8 | medium |  |
+| Gabriel | ARS | 8.4 | 5.15 | 0.99 | 87 | 0.33 | 31.0 | medium |  |
+| Murillo | NFO | 5.5 | 5.15 | 0.92 | 83 | 0.42 | 1.7 | medium |  |
+| De Cuyper | BHA | 5.9 | 5.06 | 0.96 | 81 | 0.01 | 57.4 | medium |  |
+| Van Hecke | TOT | 5.1 | 4.97 | 0.93 | 82 | 0.33 | 18.9 | medium |  |
+| Bogle | LEE | 5.0 | 4.66 | 0.98 | 83 | 0.06 | 13.4 | medium |  |
+| Justin | LEE | 4.6 | 4.48 | 0.95 | 84 | 0.20 | 4.0 | medium |  |
+| N.Williams | NFO | 4.7 | 4.43 | 0.88 | 79 | 0.12 | 3.9 | medium |  |
+| Mukiele | SUN | 5.3 | 4.31 | 0.88 | 77 | 0.48 | 1.7 | medium |  |
+| Diop | IPS | 3.8 | 4.22 | 0.95 | 83 | 0.39 | 7.9 | medium |  |
+| Richards | CRY | 4.8 | 4.21 | 0.97 | 86 | 0.62 | 0.5 | medium |  |
+| Jair Cunha | NFO | 4.4 | 4.18 | 0.86 | 76 | 0.20 | 0.3 | medium |  |
+| Pinnock | COV | 4.5 | 4.12 | 0.87 | 79 | 0.48 | 0.1 | medium |  |
 
 ### MID
 
 | Player | Team | £ | xP | P(60+) | Mins | DefCon | Own% | Conf | Note |
 |---|---|--:|--:|--:|--:|--:|--:|---|---|
-| B.Fernandes | MUN | 11.8 | 5.48 | 0.94 | 84 | 0.10 | 21.8 | medium |  |
-| Gibbs-White | NFO | 7.9 | 5.04 | 0.94 | 84 | 0.02 | 13.6 | medium |  |
-| Groß | BHA | 6.4 | 4.92 | 0.97 | 86 | 0.08 | 48.6 | medium |  |
-| Wirtz | LIV | 8.1 | 4.70 | 0.93 | 79 | 0.10 | 39.7 | medium |  |
-| Barnes | NEW | 6.8 | 4.58 | 0.96 | 85 | 0.04 | 30.4 | medium |  |
-| Tavernier | BOU | 6.6 | 4.55 | 0.88 | 76 | 0.11 | 21.1 | medium |  |
-| Ødegaard | ARS | 6.9 | 4.54 | 0.96 | 81 | 0.03 | 23.6 | medium |  |
-| Rogers | CHE | 8.2 | 4.51 | 0.99 | 87 | 0.08 | 45.1 | medium |  |
-| Mbeumo | MUN | 7.5 | 4.48 | 0.88 | 76 | 0.01 | 10.0 | medium |  |
-| Gomez | BHA | 5.1 | 4.41 | 0.95 | 80 | 0.28 | 7.6 | medium |  |
-| Dewsbury-Hall | EVE | 6.6 | 4.32 | 0.97 | 86 | 0.14 | 4.9 | medium |  |
-| Palmer | CHE | 9.5 | 4.30 | 0.93 | 83 | 0.04 | 15.6 | medium |  |
+| B.Fernandes | MUN | 11.8 | 5.65 | 0.94 | 84 | 0.10 | 21.8 | medium |  |
+| Gibbs-White | NFO | 7.9 | 5.10 | 0.94 | 84 | 0.02 | 12.8 | medium |  |
+| Groß | BHA | 6.4 | 4.91 | 0.97 | 86 | 0.08 | 49.5 | medium |  |
+| Mbeumo | MUN | 7.5 | 4.64 | 0.88 | 76 | 0.01 | 10.0 | medium |  |
+| Wirtz | LIV | 8.1 | 4.61 | 0.93 | 79 | 0.10 | 39.2 | medium |  |
+| Barnes | NEW | 6.8 | 4.55 | 0.96 | 85 | 0.04 | 31.4 | medium |  |
+| Rogers | CHE | 8.2 | 4.46 | 0.99 | 87 | 0.08 | 45.5 | medium |  |
+| Tavernier | BOU | 6.6 | 4.45 | 0.88 | 76 | 0.11 | 21.7 | medium |  |
+| Ødegaard | ARS | 6.9 | 4.42 | 0.96 | 81 | 0.03 | 22.9 | medium |  |
+| Gomez | BHA | 5.1 | 4.40 | 0.95 | 80 | 0.28 | 7.6 | medium |  |
+| Dewsbury-Hall | EVE | 6.6 | 4.30 | 0.97 | 86 | 0.13 | 4.9 | medium |  |
+| Palmer | CHE | 9.5 | 4.25 | 0.93 | 83 | 0.04 | 15.7 | medium |  |
 
 ### FWD
 
 | Player | Team | £ | xP | P(60+) | Mins | DefCon | Own% | Conf | Note |
 |---|---|--:|--:|--:|--:|--:|--:|---|---|
-| Haaland | MCI | 15.9 | 5.76 | 0.99 | 87 | - | 78.5 | medium |  |
-| Calvert-Lewin | LEE | 6.6 | 4.68 | 0.96 | 82 | - | 33.1 | medium |  |
-| Isak | LIV | 9.0 | 4.45 | 0.92 | 78 | - | 18.1 | medium |  |
-| N.Jackson | AVL | 7.0 | 4.20 | 0.92 | 75 | - | 28.0 | medium |  |
-| Barry | EVE | 5.6 | 4.10 | 0.88 | 75 | - | 8.3 | medium |  |
-| Thiago | BRE | 8.0 | 3.93 | 0.83 | 70 | 0.02 | 14.0 | medium |  |
-| Evanilson | BOU | 6.5 | 3.92 | 0.91 | 76 | 0.03 | 15.7 | medium |  |
-| Havertz | ARS | 7.6 | 3.59 | 0.86 | 73 | - | 9.7 | medium |  |
+| Haaland | MCI | 15.9 | 5.76 | 0.99 | 87 | - | 78.9 | medium |  |
+| Calvert-Lewin | LEE | 6.6 | 4.93 | 0.96 | 85 | - | 33.4 | medium |  |
+| Isak | LIV | 9.0 | 4.45 | 0.92 | 78 | - | 17.4 | medium |  |
+| Barry | EVE | 5.6 | 4.21 | 0.88 | 77 | - | 8.4 | medium |  |
+| N.Jackson | AVL | 7.0 | 4.20 | 0.92 | 75 | - | 28.7 | medium |  |
+| Thiago | BRE | 8.0 | 3.93 | 0.83 | 70 | 0.02 | 13.2 | medium |  |
+| Evanilson | BOU | 6.5 | 3.92 | 0.91 | 76 | 0.03 | 15.9 | medium |  |
+| Havertz | ARS | 7.6 | 3.59 | 0.86 | 73 | - | 9.3 | medium |  |
 | Kostoulas | BHA | 5.4 | 3.42 | 0.76 | 64 | 0.10 | 5.9 | medium |  |
 | Delap | NFO | 5.3 | 3.11 | 0.78 | 66 | - | 2.9 | medium |  |
 | Solanke | TOT | 5.8 | 2.59 | 0.58 | 54 | 0.02 | 0.9 | low |  |
-| João Pedro | CHE | 7.8 | 2.33 | 0.42 | 37 | - | 41.0 | low |  |
+| João Pedro | CHE | 7.8 | 2.33 | 0.42 | 37 | - | 41.2 | low |  |
